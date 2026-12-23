@@ -100,6 +100,18 @@ Until Apple fixes this, I&#39;ll keep the workaround in place. If you have seen 
 this might be the reason.</p>
 </div>
 </div>
+<div id="outline-container-headline-3" class="outline-2">
+<h2 id="headline-3">
+Addendum (2026-12-23)
+</h2>
+<div id="outline-text-headline-3" class="outline-text-2">
+<p>
+After writing this post I found that Craig Andera had already reported the same crash to the Emacs developers, in
+October, with a reproduction that triggers it by scrolling through a photo:
+<a href="https://debbugs.gnu.org/cgi/bugreport.cgi?bug=82099">bug#82099</a>. I have added my findings to that report. Follow it
+there if you want to know when Emacs gets a fix.</p>
+</div>
+</div>
 ]]></content></entry><entry><title type="html">&lt;![CDATA[AI and OSS communities]]&gt;</title><link href="https://turingmachine.org/bl/2026-12-04-ai_and_oss_communities.html"/><updated>2026-12-04T13:06:19+09:00</updated><id>https://turingmachine.org/bl/2026-12-04-ai_and_oss_communities.html</id><content type="html"><![CDATA[
 <p>
 AI is changing everything, and open source (OSS) is not being spared. Agentic AI is allowing developers to create
