@@ -1526,7 +1526,7 @@ column.  Be warned: there might be mistakes in this table. You should
 not rely on this table to make any decisions. Use the <a href="http://www.nserc-crsng.gc.ca/nserc-crsng/fundingdecisions-decisionsfinancement/index_eng.asp">original</a> at
 NSERC. The amounts are per year.</p>
 <table border="2" cellspacing="0" cellpadding="6" rules="groups" frame="hsides"  class="sortable">
-<head><script src="http://turingmachine.org/~dmg/sortable.js"></script></head>
+<head><script src="https://turingmachine.org/~dmg/sortable.js"></script></head>
 <colgroup>
 <col  class="left" />
 
