@@ -1,125 +1,24 @@
-
-<!DOCTYPE HTML>
-<html>
-<head>
-	<meta charset="utf-8">
-	<title>Will My Patch Make It? And How Fast? Case Study on the Linux Kernel - turingMachine</title>
-	<meta name="author" content="Daniel German">
-
-	
-	<meta name="description" content="Today Yujuan presented our paper Will My Patch Make It? And How Fast? Case Study on the Linux Kernel at MSR 2013. Its full bibliographic entry is: Y &hellip;">
-	
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-	<link href="/atom.xml" rel="alternate" title="turingMachine" type="application/atom+xml">
-	<link rel="canonical" href="">
-	<link href="/favicon.png" rel="shortcut icon">
-	<link href="/stylesheets/screen.css" media="screen, projection" rel="stylesheet" type="text/css">
-	<!--[if lt IE 9]><script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script><![endif]-->
-	<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"></script>
-        <script src="http://turingmachine.org/~dmg/sortable.js"></script>
-	
-</head>
-
-
-<body>
-	<header id="header" class="inner"><h1><a href="/bl">turingMachine</a></h1>
-<nav id="main-nav"><ul class="main">
-	<li><a href="/bl/">Blog</a></li>
-	<li><a href="/research/">Research</a></li>
-	<li><a href="/bl/archives">Archives</a></li>
-        <li><a href="/who-i-am">About&nbsp;me</a></li>
-        <li><a href="http://silvernegative.com">My&nbsp;photography</a></li>
-</ul>
-</nav>
-<nav id="mobile-nav">
-	<div class="alignleft menu">
-		<a class="button">Menu</a>
-		<div class="container"><ul class="main">
-	<li><a href="/bl/">Blog</a></li>
-	<li><a href="/research/">Research</a></li>
-	<li><a href="/bl/archives">Archives</a></li>
-        <li><a href="/who-i-am">About&nbsp;me</a></li>
-        <li><a href="http://silvernegative.com">My&nbsp;photography</a></li>
-</ul>
-</div>
-	</div>
-	<div class="alignright search">
-		<a class="button"></a>
-		<div class="container">
-			<form action="http://google.com/search" method="get">
-				<input type="text" name="q" results="0">
-				<input type="hidden" name="q" value="site:turingmachine.org">
-			</form>
-		</div>
-	</div>
-</nav>
-<nav id="sub-nav" class="alignright">
-	<div class="social">
-		
-		
-		
-		
-    
-		
-		
-		
-		
-		
-		<a class="rss" href="/atom.xml" title="RSS">RSS</a>
-		
-	</div>
-	<form class="search" action="http://google.com/search" method="get">
-		<input class="alignright" type="text" name="q" results="0">
-		<input type="hidden" name="q" value="site:turingmachine.org">
-	</form>
-</nav>
-
-</header>
-	
-		
-	
-	<div id="content" class="inner"><article class="post">
-
-	<h2 class="title">Will My Patch Make It? And How Fast? Case Study on the Linux Kernel</h2>
-	<div class="entry-content">
-       
-        <div class="entry-image">
-        <a class="fancybox" rel="group" href="/assets/images/960227_750.jpg"><img src="/assets/images/960227_750.jpg" alt=""></a>
-        </div>
-       
-        <p>Today Yujuan presented our paper <a href="../assets/pdfs/papers/dmg2013_msrPatch.pdf">Will My Patch Make It? And How Fast? Case Study on the Linux Kernel</a> at <a href="http://2013.msrconf.org/">MSR 2013</a>. Its full bibliographic entry is:</p>
-
-<blockquote>
-
-Y. Jiang, B. Adams and D. M. German, “Will My Patch Make It? And How Fast? Case Study on the Linux Kernel”, in <i>International Working Conference of Mining Software Repositories, MSR&#8217;2013</i>, 2013, 101&#8211;110.
-</blockquote>
-
-
-
-
-<!-- more -->
-
-
-<p>The main objective of the paper is to try to determine what are the
-characteristics that make a patch being accepted by the Linux
-development team.</p>
-
-<p>This is its Bibtex entry:</p>
-
-<pre><code>@inproceedings{dmg2013-relenggit,
-  title="{Will My Patch Make It? And How Fast? Case Study on the Linux Kernel}",
+<!doctype html><html lang=en><head><meta charset=utf-8><title>Will My Patch Make It? And How Fast? Case Study on the Linux Kernel - turingMachine</title><meta name=author content="Daniel German"><meta name=description content="Today Yujuan presented our paper Will My Patch Make It? And How Fast? Case Study on the Linux Kernel at MSR 2013. Its full bibliographic entry is: …"><meta name=viewport content="width=device-width,initial-scale=1,maximum-scale=1"><link href=../atom.xml rel=alternate title=turingMachine type=application/atom+xml><link rel=canonical href=https://turingmachine.org/bl/2013-05-19-will-my-patch-make-it-linux-msr-2013.html><link href=../favicon.png rel="shortcut icon"><link href=../stylesheets/screen.css media="screen, projection" rel=stylesheet type=text/css><link href=../pagefind/pagefind-ui.css rel=stylesheet type=text/css></head><body><header id=header class=inner><h1><a href=../>turingMachine</a></h1><nav id=main-nav><ul class=main><li><a href=../bl/>Blog</a></li><li><a href=../research/>Research</a></li><li><a href=../bl/archives/>Archives</a></li><li><a href=../who-i-am/>About&nbsp;me</a></li><li><a href=http://silvernegative.com>My&nbsp;photography</a></li></ul></nav><nav id=mobile-nav><div class="alignleft menu"><a class=button>Menu</a><div class=container><ul class=main><li><a href=../bl/>Blog</a></li><li><a href=../research/>Research</a></li><li><a href=../bl/archives/>Archives</a></li><li><a href=../who-i-am/>About&nbsp;me</a></li><li><a href=http://silvernegative.com>My&nbsp;photography</a></li></ul></div></div><div class="alignright search"><a class=button></a><div class=container><div id=search></div></div></div></nav><nav id=sub-nav class=alignright><div class=social><a class=rss href=../atom.xml title=RSS>RSS</a></div><div class=search><div id=search-inline></div></div></nav></header><div id=content class=inner data-pagefind-body><article class=post><h2 class=title>Will My Patch Make It? And How Fast? Case Study on the Linux Kernel</h2><div class=entry-content><div class=entry-image><img src=../bl/2013-05-19-will-my-patch-make-it-linux-msr-2013/960227_750.jpg alt></div><p>Today Yujuan presented our paper <a href=../bl/2013-05-19-will-my-patch-make-it-linux-msr-2013/dmg2013_msrPatch.pdf>Will My Patch Make It? And How Fast? Case Study on the Linux Kernel</a> at <a href=http://2013.msrconf.org/>MSR 2013</a>. Its full bibliographic entry is:</p><blockquote><pre>
+@inproceedings{dmg2013-relenggit,
+  title={Will My Patch Make It? And How Fast? Case Study on the Linux Kernel},
   author={Yujuan Jiang and Bram Adams and Daniel M. German},
   booktitle={International Working Conference of Mining Software Repositories, MSR'2013},
   year={2013},
   month= "May",
   pages = "101--110",
 }
-</code></pre>
-
-<p>and this its abstract:</p>
-
-<blockquote><p>The Linux kernel follows an extremely distributed reviewing and
+</pre></blockquote><p>The main objective of the paper is to try to determine what are the
+characteristics that make a patch being accepted by the Linux
+development team.</p><p>This is its Bibtex entry:</p><pre class=example>
+@inproceedings{dmg2013-relenggit,
+  title=&#34;{Will My Patch Make It? And How Fast? Case Study on the Linux Kernel}&#34;,
+  author={Yujuan Jiang and Bram Adams and Daniel M. German},
+  booktitle={International Working Conference of Mining Software Repositories, MSR&#39;2013},
+  year={2013},
+  month= &#34;May&#34;,
+  pages = &#34;101--110&#34;,
+}
+</pre><p>and this its abstract:</p><blockquote><p>The Linux kernel follows an extremely distributed reviewing and
 integration process supported by 130 developer mailing lists and a
 hierarchy of dozens of Git repositories for version control. Since not
 every patch can make it and of those that do, some patches require a
@@ -135,94 +34,6 @@ the patches makes it into a Linux release, and that most of them need
 experienced developers are more easily accepted and faster reviewed
 and integrated. Additionally, reviewing time is impacted by submission
 time, the number of affected subsystems by the patch and the number of
-requested reviewers.</p></blockquote>
-
-<p>The main outcome is that experience plays one of the most important
-factors.</p>
-
-<p>&#x2013;dmg</p>
-</div>
-
-
-<div class="meta">
-	<div class="date">
-
-
-
-
-
-
-
-
-  
-
-
-<time datetime="2013-05-19T00:00:00-05:00" pubdate data-updated="true">May 19<span>th</span>, 2013</time></div>
-	<div class="tags">
-
-
-	<a class='category' href='/bl/categories/papers/'>papers</a>, <a class='category' href='/bl/categories/research/'>research</a>
-
-
-</div>
-	
-</div>
-
-
-
-
-<div id="sub-nav"> 
-        <div class="clear">&nbsp;</div> 
-        <div class="left"> 
-         
-                <a href="/bl/2013-05-16-msr-2013.html" title="Previous Post: 
-The Data Track at MSR 2013">Older: The Data Track at MSR 2013</a> 
-         
-        </div> 
-
-        <div class="right"> 
-         
-                <a href="/bl/2013-05-20-we-are-not-afraid-to-fail.html" title="next Post: 
-We are not afraid to fail">Newer: We are not afraid to fail </a> 
-         
-        </div> 
-        <div class="clear">&nbsp;</div> 
-</div> 
-</article>
-
-
-	<div class="share">
-	<div class="addthis_toolbox addthis_default_style ">
-	
-	
-	<a class="addthis_button_tweet"></a>
-	
-	
-	<a class="addthis_counter addthis_pill_style"></a>
-	</div>
-  <script type="text/javascript" src="http://s7.addthis.com/js/250/addthis_widget.js#pubid="></script>
-</div>
-
-
-
-</div>
-	<footer id="footer" class="inner">Copyright &copy; 2013
-
-    Daniel German
-
-</footer>
-	<script src="/javascripts/slash.js"></script>
-<script src="/javascripts/jquery.fancybox.pack.js"></script>
-<script type="text/javascript">
-(function($){
-	$('.fancybox').fancybox();
-})(jQuery);
-</script> <!-- Delete or comment this line to disable Fancybox -->
-
-
-
-
-
-
-</body>
-</html>
+requested reviewers.</p></blockquote><p>The main outcome is that experience plays one of the most important
+factors.</p><p>–dmg</p></div><div class=meta><div class=date><time datetime=2013-05-19T00:00:00Z pubdate>May 19, 2013</time></div><div class=tags><a class=category href=../categories/research/>research</a>
+<a class=category href=../categories/papers/>papers</a></div></div></article><div id=sub-nav><div class=clear>&nbsp;</div><div class=left><a href=../bl/2013-05-16-msr-2013.html>Older: The Data Track at MSR 2013</a></div><div class=right><a href=../bl/2013-05-20-we-are-not-afraid-to-fail.html>Newer: We are not afraid to fail</a></div><div class=clear>&nbsp;</div></div></div><footer id=footer class=inner>Copyright &copy; 2026 Daniel German</footer><script src=../pagefind/pagefind-ui.js></script><script>window.addEventListener("DOMContentLoaded",function(){document.getElementById("search-inline")&&new PagefindUI({element:"#search-inline",showSubResults:!0}),document.getElementById("search")&&new PagefindUI({element:"#search",showSubResults:!0})})</script></body></html>
